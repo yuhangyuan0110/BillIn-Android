@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Billin</string>
+    <string name="type_icon">类型图标</string>
+    <string name="add_bill">添加账单</string>
+    <string name="total_income">总收入</string>
+    <string name="total_expense">总支出</string>
+    <string name="balance">余额</string>
+    <string name="income">收入</string>
+    <string name="expense">支出</string>
+    <string name="all">全部</string>
+    <string name="category">分类</string>
+    <string name="description">描述</string>
+    <string name="amount">金额</string>
+    <string name="date">日期</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="edit">编辑</string>
+    <string name="no_bills">暂无账单记录</string>
+    <string name="sample_data">添加示例数据</string>
+    <string name="clear_all">清空所有</string>
+    <string name="delete_confirmation">确定要删除这个账单吗？</string>
+    <string name="clear_all_confirmation">确定要清空所有账单数据吗？此操作不可恢复！</string>
+    <string name="edit_bill">编辑账单</string>
+    <string name="update">更新</string>
+    <string name="loading">加载中...</string>
+</resources>
